@@ -1,74 +1,24 @@
 {
-  "generated_at": "2026-12-04T02:31:48.201013Z",
+  "generated_at": "2026-12-12T16:37:17.057483Z",
   "stats": {
-    "total_servers": 1381,
-    "working_servers": 113,
-    "dead_servers": 1268,
+    "total_servers": 1370,
+    "working_servers": 115,
+    "dead_servers": 1255,
     "excluded_servers": 0,
     "last_run_id": 1,
-    "last_run_at": "2026-12-04T00:32:29.873998",
-    "last_run_working": 4300
+    "last_run_at": "2026-12-12T14:13:36.897868",
+    "last_run_working": 2564
   },
-  "server_count": 113,
+  "server_count": 115,
   "servers": [
     {
-      "fingerprint": "dc789246de6f2665",
-      "host": "15.204.233.41",
-      "port": 8882,
-      "protocol": "ss",
-      "name": "",
-      "country_code": "US",
-      "latency_ms": 42,
-      "score": 100.0
-    },
-    {
-      "fingerprint": "f45e519e9c04fde4",
-      "host": "135.148.42.13",
-      "port": 8388,
-      "protocol": "ss",
+      "fingerprint": "cfbab7659082f06e",
+      "host": "67.220.85.46",
+      "port": 18000,
+      "protocol": "vmess",
       "name": "",
       "country_code": "US",
       "latency_ms": 43,
-      "score": 100.0
-    },
-    {
-      "fingerprint": "6ad87e518113c42e",
-      "host": "138.197.89.234",
-      "port": 28960,
-      "protocol": "ss",
-      "name": "",
-      "country_code": "US",
-      "latency_ms": 55,
-      "score": 100.0
-    },
-    {
-      "fingerprint": "632ad02a237aa807",
-      "host": "47.253.226.114",
-      "port": 443,
-      "protocol": "vless",
-      "name": "",
-      "country_code": "US",
-      "latency_ms": 41,
-      "score": 100.0
-    },
-    {
-      "fingerprint": "d22ff5a696c6229a",
-      "host": "198.98.53.130",
-      "port": 443,
-      "protocol": "ss",
-      "name": "",
-      "country_code": "US",
-      "latency_ms": 56,
-      "score": 100.0
-    },
-    {
-      "fingerprint": "e1647c172861e035",
-      "host": "45.86.51.18",
-      "port": 19999,
-      "protocol": "ss",
-      "name": "",
-      "country_code": "US",
-      "latency_ms": 27,
       "score": 100.0
     },
     {
@@ -78,18 +28,68 @@
       "protocol": "ss",
       "name": "",
       "country_code": "US",
-      "latency_ms": 48,
+      "latency_ms": 38,
       "score": 100.0
     },
     {
-      "fingerprint": "724785c50e5d47eb",
-      "host": "15.204.247.206",
-      "port": 4444,
+      "fingerprint": "e1647c172861e035",
+      "host": "45.86.51.18",
+      "port": 19999,
       "protocol": "ss",
       "name": "",
       "country_code": "US",
-      "latency_ms": 49,
+      "latency_ms": 25,
       "score": 100.0
+    },
+    {
+      "fingerprint": "b058516cd4da62c3",
+      "host": "38.107.226.140",
+      "port": 19999,
+      "protocol": "ss",
+      "name": "",
+      "country_code": "US",
+      "latency_ms": 18,
+      "score": 100.0
+    },
+    {
+      "fingerprint": "632ad02a237aa807",
+      "host": "47.253.226.114",
+      "port": 443,
+      "protocol": "vless",
+      "name": "",
+      "country_code": "US",
+      "latency_ms": 33,
+      "score": 100.0
+    },
+    {
+      "fingerprint": "7d3bd2485413573d",
+      "host": "200.102.179.179",
+      "port": 8388,
+      "protocol": "ss",
+      "name": "",
+      "country_code": "US",
+      "latency_ms": 58,
+      "score": 99.9
+    },
+    {
+      "fingerprint": "68aeacc8ea64e2fb",
+      "host": "149.40.57.134",
+      "port": 19999,
+      "protocol": "ss",
+      "name": "",
+      "country_code": "US",
+      "latency_ms": 77,
+      "score": 99.8
+    },
+    {
+      "fingerprint": "54547555ad785fd8",
+      "host": "192.99.151.230",
+      "port": 8388,
+      "protocol": "ss",
+      "name": "",
+      "country_code": "CA",
+      "latency_ms": 87,
+      "score": 99.7
     },
     {
       "fingerprint": "2e7e366700b8158b",
@@ -98,108 +98,38 @@
       "protocol": "ss",
       "name": "",
       "country_code": "US",
-      "latency_ms": 70,
-      "score": 99.8
-    },
-    {
-      "fingerprint": "2c158964343ea22f",
-      "host": "149.40.57.138",
-      "port": 19999,
-      "protocol": "ss",
-      "name": "",
-      "country_code": "US",
-      "latency_ms": 93,
-      "score": 99.7
-    },
-    {
-      "fingerprint": "ed10019c6b105d99",
-      "host": "15.204.246.108",
-      "port": 8881,
-      "protocol": "ss",
-      "name": "",
-      "country_code": "US",
-      "latency_ms": 91,
-      "score": 99.7
-    },
-    {
-      "fingerprint": "d3e9530c1cd4ea3f",
-      "host": "184.107.106.77",
-      "port": 8388,
-      "protocol": "ss",
-      "name": "",
-      "country_code": "CA",
-      "latency_ms": 95,
+      "latency_ms": 96,
       "score": 99.6
     },
     {
-      "fingerprint": "867d226e7879f660",
-      "host": "134.195.196.211",
-      "port": 18000,
-      "protocol": "vmess",
-      "name": "",
-      "country_code": "CA",
-      "latency_ms": 113,
-      "score": 99.5
-    },
-    {
-      "fingerprint": "6defea06f450b383",
-      "host": "193.151.160.9",
+      "fingerprint": "df1aff07d4c83cab",
+      "host": "185.215.132.18",
       "port": 19999,
       "protocol": "ss",
       "name": "",
       "country_code": "US",
-      "latency_ms": 110,
+      "latency_ms": 112,
       "score": 99.5
     },
     {
-      "fingerprint": "e618c3b0c1a86ab4",
-      "host": "108.181.88.2",
-      "port": 443,
+      "fingerprint": "dc789246de6f2665",
+      "host": "15.204.233.41",
+      "port": 8882,
       "protocol": "ss",
       "name": "",
       "country_code": "US",
-      "latency_ms": 126,
-      "score": 99.4
-    },
-    {
-      "fingerprint": "3594bae8de0f5b0e",
-      "host": "169.197.140.247",
-      "port": 19999,
-      "protocol": "ss",
-      "name": "",
-      "country_code": "US",
-      "latency_ms": 120,
-      "score": 99.4
-    },
-    {
-      "fingerprint": "b1f03dddcf037d01",
-      "host": "169.40.42.35",
-      "port": 443,
-      "protocol": "vless",
-      "name": "",
-      "country_code": "US",
-      "latency_ms": 135,
+      "latency_ms": 133,
       "score": 99.3
     },
     {
-      "fingerprint": "5ba013487ebd7169",
-      "host": "51.222.12.127",
-      "port": 445,
+      "fingerprint": "f45e519e9c04fde4",
+      "host": "135.148.42.13",
+      "port": 8388,
       "protocol": "ss",
       "name": "",
-      "country_code": "CA",
-      "latency_ms": 145,
-      "score": 99.2
-    },
-    {
-      "fingerprint": "c3e6ca511818662f",
-      "host": "129.146.143.80",
-      "port": 48111,
-      "protocol": "vmess",
-      "name": "",
       "country_code": "US",
-      "latency_ms": 184,
-      "score": 98.9
+      "latency_ms": 29,
+      "score": 99.2
     },
     {
       "fingerprint": "87d331b67c929895",
@@ -208,7 +138,7 @@
       "protocol": "ss",
       "name": "",
       "country_code": "US",
-      "latency_ms": 184,
+      "latency_ms": 185,
       "score": 98.9
     },
     {
@@ -218,8 +148,18 @@
       "protocol": "ss",
       "name": "",
       "country_code": "US",
-      "latency_ms": 186,
+      "latency_ms": 184,
       "score": 98.9
+    },
+    {
+      "fingerprint": "eeb7f411478445c6",
+      "host": "84.17.41.2",
+      "port": 18000,
+      "protocol": "vmess",
+      "name": "",
+      "country_code": "US",
+      "latency_ms": 204,
+      "score": 98.8
     },
     {
       "fingerprint": "93e979f93cc80765",
@@ -228,8 +168,38 @@
       "protocol": "ss",
       "name": "",
       "country_code": "US",
-      "latency_ms": 194,
+      "latency_ms": 195,
       "score": 98.8
+    },
+    {
+      "fingerprint": "918f78e88a3be6c7",
+      "host": "15.204.247.244",
+      "port": 443,
+      "protocol": "ss",
+      "name": "",
+      "country_code": "US",
+      "latency_ms": 202,
+      "score": 98.8
+    },
+    {
+      "fingerprint": "4b81478a6d9a5c2b",
+      "host": "67.220.73.247",
+      "port": 443,
+      "protocol": "ss",
+      "name": "",
+      "country_code": "US",
+      "latency_ms": 99,
+      "score": 98.8
+    },
+    {
+      "fingerprint": "75982541e0bbdd4c",
+      "host": "169.197.142.22",
+      "port": 18000,
+      "protocol": "vmess",
+      "name": "",
+      "country_code": "US",
+      "latency_ms": 225,
+      "score": 98.6
     },
     {
       "fingerprint": "af165629a11bc103",
@@ -238,38 +208,18 @@
       "protocol": "vmess",
       "name": "",
       "country_code": "US",
-      "latency_ms": 229,
-      "score": 98.6
-    },
-    {
-      "fingerprint": "56b52dc2353cd1a9",
-      "host": "84.17.41.2",
-      "port": 18000,
-      "protocol": "vmess",
-      "name": "",
-      "country_code": "US",
-      "latency_ms": 235,
+      "latency_ms": 233,
       "score": 98.5
     },
     {
-      "fingerprint": "bbe42dfd4700d359",
-      "host": "185.176.206.9",
-      "port": 19999,
+      "fingerprint": "ed10019c6b105d99",
+      "host": "15.204.246.108",
+      "port": 8881,
       "protocol": "ss",
       "name": "",
-      "country_code": "GB",
-      "latency_ms": 275,
+      "country_code": "US",
+      "latency_ms": 221,
       "score": 98.2
-    },
-    {
-      "fingerprint": "d20a7abcd2a8868e",
-      "host": "136.176.66.193",
-      "port": 443,
-      "protocol": "ss",
-      "name": "",
-      "country_code": "DE",
-      "latency_ms": 288,
-      "score": 98.1
     },
     {
       "fingerprint": "e233830f643092d3",
@@ -278,47 +228,47 @@
       "protocol": "ss",
       "name": "",
       "country_code": "DE",
-      "latency_ms": 283,
+      "latency_ms": 286,
       "score": 98.1
     },
     {
-      "fingerprint": "13c586887cfcc0c6",
-      "host": "15.204.246.107",
-      "port": 8888,
+      "fingerprint": "46321c61a65c5e17",
+      "host": "23.162.152.245",
+      "port": 443,
       "protocol": "ss",
+      "name": "",
+      "country_code": "FR",
+      "latency_ms": 302,
+      "score": 98.0
+    },
+    {
+      "fingerprint": "46d9a49407e3e21d",
+      "host": "15.204.97.219",
+      "port": 23576,
+      "protocol": "vless",
       "name": "",
       "country_code": "US",
-      "latency_ms": 282,
-      "score": 98.1
-    },
-    {
-      "fingerprint": "46dac716ce70d673",
-      "host": "141.98.101.181",
-      "port": 443,
-      "protocol": "ss",
-      "name": "",
-      "country_code": "GB",
-      "latency_ms": 300,
+      "latency_ms": 301,
       "score": 98.0
     },
     {
-      "fingerprint": "ed7bd9c876066741",
-      "host": "141.98.101.179",
+      "fingerprint": "82bfbc25b8f1a176",
+      "host": "82.38.31.162",
       "port": 443,
       "protocol": "ss",
       "name": "",
-      "country_code": "GB",
-      "latency_ms": 294,
+      "country_code": "NL",
+      "latency_ms": 301,
       "score": 98.0
     },
     {
-      "fingerprint": "dd958252471eb70b",
-      "host": "141.98.101.182",
-      "port": 443,
+      "fingerprint": "76c5642cdc431aed",
+      "host": "82.38.31.202",
+      "port": 8080,
       "protocol": "ss",
       "name": "",
-      "country_code": "GB",
-      "latency_ms": 300,
+      "country_code": "NL",
+      "latency_ms": 299,
       "score": 98.0
     },
     {
@@ -328,7 +278,27 @@
       "protocol": "ss",
       "name": "",
       "country_code": "NL",
-      "latency_ms": 302,
+      "latency_ms": 301,
+      "score": 98.0
+    },
+    {
+      "fingerprint": "ec16276a73f27ba0",
+      "host": "82.38.31.62",
+      "port": 8080,
+      "protocol": "ss",
+      "name": "",
+      "country_code": "NL",
+      "latency_ms": 301,
+      "score": 98.0
+    },
+    {
+      "fingerprint": "e6889f7a77edbb97",
+      "host": "82.38.31.61",
+      "port": 8080,
+      "protocol": "ss",
+      "name": "",
+      "country_code": "NL",
+      "latency_ms": 300,
       "score": 98.0
     },
     {
@@ -338,67 +308,17 @@
       "protocol": "vless",
       "name": "",
       "country_code": "US",
-      "latency_ms": 309,
-      "score": 97.9
-    },
-    {
-      "fingerprint": "82bfbc25b8f1a176",
-      "host": "82.38.31.162",
-      "port": 443,
-      "protocol": "ss",
-      "name": "",
-      "country_code": "NL",
-      "latency_ms": 308,
-      "score": 97.9
-    },
-    {
-      "fingerprint": "46d9a49407e3e21d",
-      "host": "15.204.97.219",
-      "port": 23576,
-      "protocol": "vless",
-      "name": "",
-      "country_code": "US",
-      "latency_ms": 310,
-      "score": 97.9
-    },
-    {
-      "fingerprint": "76c5642cdc431aed",
-      "host": "82.38.31.202",
-      "port": 8080,
-      "protocol": "ss",
-      "name": "",
-      "country_code": "NL",
-      "latency_ms": 310,
-      "score": 97.9
-    },
-    {
-      "fingerprint": "177b3a398c320b7f",
-      "host": "82.38.31.217",
-      "port": 8080,
-      "protocol": "ss",
-      "name": "",
-      "country_code": "NL",
       "latency_ms": 307,
       "score": 97.9
     },
     {
-      "fingerprint": "6efb3e24f1655e1f",
-      "host": "82.38.31.210",
+      "fingerprint": "2d6137097cf01fe0",
+      "host": "82.38.31.179",
       "port": 8080,
       "protocol": "ss",
       "name": "",
       "country_code": "NL",
-      "latency_ms": 307,
-      "score": 97.9
-    },
-    {
-      "fingerprint": "0923fe943b96b481",
-      "host": "82.38.31.214",
-      "port": 8080,
-      "protocol": "ss",
-      "name": "",
-      "country_code": "NL",
-      "latency_ms": 316,
+      "latency_ms": 314,
       "score": 97.9
     },
     {
@@ -408,37 +328,7 @@
       "protocol": "ss",
       "name": "",
       "country_code": "NL",
-      "latency_ms": 316,
-      "score": 97.9
-    },
-    {
-      "fingerprint": "ea7fdafe0a74a163",
-      "host": "82.38.31.199",
-      "port": 8080,
-      "protocol": "ss",
-      "name": "",
-      "country_code": "NL",
-      "latency_ms": 306,
-      "score": 97.9
-    },
-    {
-      "fingerprint": "43566cc26e0bfb9b",
-      "host": "15.204.246.132",
-      "port": 7307,
-      "protocol": "ss",
-      "name": "",
-      "country_code": "US",
-      "latency_ms": 305,
-      "score": 97.9
-    },
-    {
-      "fingerprint": "103e7f6d073cfe03",
-      "host": "82.38.31.66",
-      "port": 8080,
-      "protocol": "ss",
-      "name": "",
-      "country_code": "NL",
-      "latency_ms": 305,
+      "latency_ms": 307,
       "score": 97.9
     },
     {
@@ -448,17 +338,7 @@
       "protocol": "ss",
       "name": "",
       "country_code": "NL",
-      "latency_ms": 308,
-      "score": 97.9
-    },
-    {
-      "fingerprint": "ec16276a73f27ba0",
-      "host": "82.38.31.62",
-      "port": 8080,
-      "protocol": "ss",
-      "name": "",
-      "country_code": "NL",
-      "latency_ms": 305,
+      "latency_ms": 306,
       "score": 97.9
     },
     {
@@ -468,37 +348,17 @@
       "protocol": "ss",
       "name": "",
       "country_code": "NL",
-      "latency_ms": 305,
+      "latency_ms": 315,
       "score": 97.9
     },
     {
-      "fingerprint": "e6889f7a77edbb97",
-      "host": "82.38.31.61",
-      "port": 8080,
+      "fingerprint": "36a14f7ced6fa1e0",
+      "host": "94.156.250.148",
+      "port": 7001,
       "protocol": "ss",
       "name": "",
-      "country_code": "NL",
-      "latency_ms": 312,
-      "score": 97.9
-    },
-    {
-      "fingerprint": "11efc16538a04251",
-      "host": "202.50.253.90",
-      "port": 19999,
-      "protocol": "ss",
-      "name": "",
-      "country_code": "IT",
-      "latency_ms": 320,
-      "score": 97.8
-    },
-    {
-      "fingerprint": "76720584f7d63ebc",
-      "host": "202.50.253.99",
-      "port": 19999,
-      "protocol": "ss",
-      "name": "",
-      "country_code": "IT",
-      "latency_ms": 320,
+      "country_code": "GB",
+      "latency_ms": 327,
       "score": 97.8
     },
     {
@@ -508,28 +368,38 @@
       "protocol": "ss",
       "name": "",
       "country_code": "IT",
-      "latency_ms": 320,
+      "latency_ms": 328,
       "score": 97.8
     },
     {
-      "fingerprint": "c20c58ff779f1bd5",
-      "host": "15.204.246.111",
-      "port": 5498,
+      "fingerprint": "6efb3e24f1655e1f",
+      "host": "82.38.31.210",
+      "port": 8080,
       "protocol": "ss",
       "name": "",
-      "country_code": "US",
-      "latency_ms": 322,
+      "country_code": "NL",
+      "latency_ms": 328,
       "score": 97.8
     },
     {
-      "fingerprint": "3162668352ac70ea",
-      "host": "202.50.253.81",
+      "fingerprint": "0923fe943b96b481",
+      "host": "82.38.31.214",
+      "port": 8080,
+      "protocol": "ss",
+      "name": "",
+      "country_code": "NL",
+      "latency_ms": 324,
+      "score": 97.8
+    },
+    {
+      "fingerprint": "bcff127c23a90a23",
+      "host": "185.164.175.81",
       "port": 19999,
       "protocol": "ss",
       "name": "",
       "country_code": "IT",
-      "latency_ms": 346,
-      "score": 97.6
+      "latency_ms": 337,
+      "score": 97.7
     },
     {
       "fingerprint": "0708cb2c91295496",
@@ -538,18 +408,38 @@
       "protocol": "ss",
       "name": "",
       "country_code": "IT",
-      "latency_ms": 352,
-      "score": 97.6
+      "latency_ms": 338,
+      "score": 97.7
     },
     {
-      "fingerprint": "d9d19e30ff8fe396",
-      "host": "202.50.253.45",
+      "fingerprint": "11efc16538a04251",
+      "host": "202.50.253.90",
       "port": 19999,
       "protocol": "ss",
       "name": "",
       "country_code": "IT",
-      "latency_ms": 346,
-      "score": 97.6
+      "latency_ms": 337,
+      "score": 97.7
+    },
+    {
+      "fingerprint": "3162668352ac70ea",
+      "host": "202.50.253.81",
+      "port": 19999,
+      "protocol": "ss",
+      "name": "",
+      "country_code": "IT",
+      "latency_ms": 334,
+      "score": 97.7
+    },
+    {
+      "fingerprint": "76720584f7d63ebc",
+      "host": "202.50.253.99",
+      "port": 19999,
+      "protocol": "ss",
+      "name": "",
+      "country_code": "IT",
+      "latency_ms": 331,
+      "score": 97.7
     },
     {
       "fingerprint": "53d995d90d0b61ac",
@@ -558,8 +448,8 @@
       "protocol": "ss",
       "name": "",
       "country_code": "IT",
-      "latency_ms": 349,
-      "score": 97.6
+      "latency_ms": 332,
+      "score": 97.7
     },
     {
       "fingerprint": "79d4e37428fa48c0",
@@ -568,37 +458,57 @@
       "protocol": "ss",
       "name": "",
       "country_code": "IT",
-      "latency_ms": 350,
-      "score": 97.6
+      "latency_ms": 333,
+      "score": 97.7
     },
     {
-      "fingerprint": "2d6137097cf01fe0",
-      "host": "82.38.31.179",
+      "fingerprint": "9e5070b72c5f6033",
+      "host": "202.50.253.36",
+      "port": 19999,
+      "protocol": "ss",
+      "name": "",
+      "country_code": "IT",
+      "latency_ms": 330,
+      "score": 97.7
+    },
+    {
+      "fingerprint": "103e7f6d073cfe03",
+      "host": "82.38.31.66",
       "port": 8080,
       "protocol": "ss",
       "name": "",
       "country_code": "NL",
+      "latency_ms": 332,
+      "score": 97.7
+    },
+    {
+      "fingerprint": "d9d19e30ff8fe396",
+      "host": "202.50.253.45",
+      "port": 19999,
+      "protocol": "ss",
+      "name": "",
+      "country_code": "IT",
       "latency_ms": 341,
       "score": 97.6
     },
     {
-      "fingerprint": "9d26f954786df313",
-      "host": "82.38.31.186",
-      "port": 8080,
+      "fingerprint": "e71b604187657fa4",
+      "host": "57.131.27.21",
+      "port": 8388,
       "protocol": "ss",
       "name": "",
-      "country_code": "NL",
-      "latency_ms": 350,
-      "score": 97.6
+      "country_code": "IT",
+      "latency_ms": 355,
+      "score": 97.5
     },
     {
-      "fingerprint": "d2f60a7432cf478f",
-      "host": "86.54.28.75",
-      "port": 443,
-      "protocol": "vless",
+      "fingerprint": "8d4edfe4943e1c49",
+      "host": "152.53.1.57",
+      "port": 8388,
+      "protocol": "ss",
       "name": "",
-      "country_code": "NL",
-      "latency_ms": 361,
+      "country_code": "AT",
+      "latency_ms": 357,
       "score": 97.5
     },
     {
@@ -608,18 +518,8 @@
       "protocol": "vless",
       "name": "",
       "country_code": "NL",
-      "latency_ms": 364,
-      "score": 97.5
-    },
-    {
-      "fingerprint": "9e5070b72c5f6033",
-      "host": "202.50.253.36",
-      "port": 19999,
-      "protocol": "ss",
-      "name": "",
-      "country_code": "IT",
-      "latency_ms": 358,
-      "score": 97.5
+      "latency_ms": 367,
+      "score": 97.4
     },
     {
       "fingerprint": "a00a0799ad8913c9",
@@ -628,48 +528,8 @@
       "protocol": "vless",
       "name": "",
       "country_code": "NL",
-      "latency_ms": 368,
-      "score": 97.4
-    },
-    {
-      "fingerprint": "29b6cd5534e54f89",
-      "host": "143.246.211.240",
-      "port": 443,
-      "protocol": "vless",
-      "name": "",
-      "country_code": "FR",
-      "latency_ms": 389,
+      "latency_ms": 378,
       "score": 97.3
-    },
-    {
-      "fingerprint": "1299c92b8fef315b",
-      "host": "50.7.169.243",
-      "port": 443,
-      "protocol": "vless",
-      "name": "",
-      "country_code": "NL",
-      "latency_ms": 389,
-      "score": 97.3
-    },
-    {
-      "fingerprint": "8579f1755a543baa",
-      "host": "185.226.172.8",
-      "port": 8008,
-      "protocol": "ss",
-      "name": "",
-      "country_code": "DE",
-      "latency_ms": 386,
-      "score": 97.3
-    },
-    {
-      "fingerprint": "8447a86c48764cda",
-      "host": "108.181.121.170",
-      "port": 443,
-      "protocol": "ss",
-      "name": "",
-      "country_code": "ES",
-      "latency_ms": 400,
-      "score": 97.2
     },
     {
       "fingerprint": "48dbf7578055459d",
@@ -678,8 +538,8 @@
       "protocol": "vless",
       "name": "",
       "country_code": "FR",
-      "latency_ms": 405,
-      "score": 97.1
+      "latency_ms": 390,
+      "score": 97.3
     },
     {
       "fingerprint": "c7cfee6841778627",
@@ -688,338 +548,288 @@
       "protocol": "vless",
       "name": "",
       "country_code": "FR",
-      "latency_ms": 427,
-      "score": 97.0
+      "latency_ms": 389,
+      "score": 97.3
     },
     {
-      "fingerprint": "ab50d93ebc5cb207",
-      "host": "128.254.186.38",
-      "port": 13337,
-      "protocol": "hysteria2",
-      "name": "",
-      "country_code": "GB",
-      "latency_ms": 439,
-      "score": 96.9
-    },
-    {
-      "fingerprint": "1a5acfce6a6b48f4",
-      "host": "128.254.186.57",
-      "port": 13337,
-      "protocol": "hysteria2",
-      "name": "",
-      "country_code": "GB",
-      "latency_ms": 439,
-      "score": 96.9
-    },
-    {
-      "fingerprint": "f78c66b569a2aee0",
-      "host": "128.254.186.190",
-      "port": 13337,
-      "protocol": "hysteria2",
-      "name": "",
-      "country_code": "GB",
-      "latency_ms": 437,
-      "score": 96.9
-    },
-    {
-      "fingerprint": "1a343f59fae8479a",
-      "host": "87.199.205.28",
-      "port": 443,
-      "protocol": "vless",
-      "name": "",
-      "country_code": "NL",
-      "latency_ms": 436,
-      "score": 96.9
-    },
-    {
-      "fingerprint": "bbd515d026523698",
-      "host": "128.254.186.222",
-      "port": 13337,
-      "protocol": "hysteria2",
-      "name": "",
-      "country_code": "GB",
-      "latency_ms": 447,
-      "score": 96.8
-    },
-    {
-      "fingerprint": "bb8dc4e8ad6231bc",
-      "host": "144.31.119.115",
-      "port": 4443,
-      "protocol": "vless",
-      "name": "",
-      "country_code": "FI",
-      "latency_ms": 451,
-      "score": 96.8
-    },
-    {
-      "fingerprint": "d7ef6944a437707e",
-      "host": "128.254.186.113",
-      "port": 13337,
-      "protocol": "hysteria2",
-      "name": "",
-      "country_code": "GB",
-      "latency_ms": 449,
-      "score": 96.8
-    },
-    {
-      "fingerprint": "100fb607cded849f",
+      "fingerprint": "17142c3204169546",
       "host": "208.69.78.217",
       "port": 2053,
       "protocol": "vless",
       "name": "",
       "country_code": "CH",
-      "latency_ms": 452,
+      "latency_ms": 448,
       "score": 96.8
     },
     {
-      "fingerprint": "4fa5c824014720e2",
-      "host": "131.123.31.161",
+      "fingerprint": "98de422e4ae0fbac",
+      "host": "31.59.169.173",
       "port": 443,
       "protocol": "vless",
       "name": "",
-      "country_code": "NL",
-      "latency_ms": 452,
-      "score": 96.8
-    },
-    {
-      "fingerprint": "4756e36b832885de",
-      "host": "171.22.183.158",
-      "port": 42848,
-      "protocol": "hysteria2",
-      "name": "",
-      "country_code": "NL",
-      "latency_ms": 358,
-      "score": 96.7
-    },
-    {
-      "fingerprint": "df24602ba90f8a9d",
-      "host": "178.162.254.38",
-      "port": 8388,
-      "protocol": "ss",
-      "name": "",
       "country_code": "DE",
-      "latency_ms": 499,
+      "latency_ms": 500,
       "score": 96.4
     },
     {
-      "fingerprint": "209aa442706f3962",
-      "host": "152.228.139.33",
-      "port": 51671,
-      "protocol": "vless",
-      "name": "",
-      "country_code": "FR",
-      "latency_ms": 525,
-      "score": 96.2
-    },
-    {
-      "fingerprint": "c7b01d4217433463",
-      "host": "107.150.93.52",
+      "fingerprint": "45d4e7efe9fbdc14",
+      "host": "72.57.78.170",
       "port": 443,
       "protocol": "vless",
       "name": "",
-      "country_code": "FI",
-      "latency_ms": 534,
-      "score": 96.1
+      "country_code": "NL",
+      "latency_ms": 444,
+      "score": 96.0
     },
     {
-      "fingerprint": "3acf316b20c94d08",
-      "host": "172.67.178.221",
+      "fingerprint": "446a098f2cf6083d",
+      "host": "217.60.94.247",
+      "port": 443,
+      "protocol": "hysteria2",
+      "name": "",
+      "country_code": "DE",
+      "latency_ms": 575,
+      "score": 95.8
+    },
+    {
+      "fingerprint": "d22ff5a696c6229a",
+      "host": "198.98.53.130",
+      "port": 443,
+      "protocol": "ss",
+      "name": "",
+      "country_code": "US",
+      "latency_ms": 386,
+      "score": 95.4
+    },
+    {
+      "fingerprint": "d826431e47667fe8",
+      "host": "207.244.243.12",
       "port": 443,
       "protocol": "vless",
       "name": "",
       "country_code": "US",
-      "latency_ms": 552,
-      "score": 95.9
+      "latency_ms": 154,
+      "score": 95.1
     },
     {
-      "fingerprint": "9e0bd868749809e8",
-      "host": "144.31.171.12",
-      "port": 443,
-      "protocol": "vless",
+      "fingerprint": "5d60935d54d16d57",
+      "host": "172.237.73.233",
+      "port": 1081,
+      "protocol": "ss",
       "name": "",
-      "country_code": "PL",
-      "latency_ms": 568,
-      "score": 95.8
+      "country_code": "SG",
+      "latency_ms": 675,
+      "score": 94.9
     },
     {
-      "fingerprint": "09ae32e47b320bcf",
-      "host": "91.211.27.231",
-      "port": 42848,
-      "protocol": "hysteria2",
-      "name": "",
-      "country_code": "NL",
-      "latency_ms": 582,
-      "score": 95.7
-    },
-    {
-      "fingerprint": "ab3986c9163ea820",
-      "host": "85.208.69.43",
-      "port": 33055,
-      "protocol": "vless",
-      "name": "",
-      "country_code": "CH",
-      "latency_ms": 485,
-      "score": 95.7
-    },
-    {
-      "fingerprint": "57cdfcca82ed39fc",
-      "host": "83.243.86.189",
+      "fingerprint": "7abf0cbd47eabc1a",
+      "host": "45.145.56.45",
       "port": 443,
       "protocol": "vless",
       "name": "",
       "country_code": "DE",
-      "latency_ms": 609,
-      "score": 95.5
+      "latency_ms": 507,
+      "score": 94.8
     },
     {
-      "fingerprint": "722b910ff79f1412",
-      "host": "103.88.243.142",
-      "port": 11592,
-      "protocol": "hysteria2",
+      "fingerprint": "177b3a398c320b7f",
+      "host": "82.38.31.217",
+      "port": 8080,
+      "protocol": "ss",
       "name": "",
-      "country_code": "RU",
-      "latency_ms": 633,
-      "score": 95.3
+      "country_code": "NL",
+      "latency_ms": 708,
+      "score": 94.7
     },
     {
-      "fingerprint": "158ed7ecf70449b9",
-      "host": "140.238.2.250",
-      "port": 443,
+      "fingerprint": "8eeec4b8a3b82e16",
+      "host": "149.88.23.202",
+      "port": 18000,
       "protocol": "vmess",
       "name": "",
-      "country_code": "KR",
-      "latency_ms": 633,
-      "score": 95.3
+      "country_code": "SG",
+      "latency_ms": 719,
+      "score": 94.6
     },
     {
-      "fingerprint": "9b97701dde6c3c36",
-      "host": "57.129.132.223",
-      "port": 80,
-      "protocol": "vmess",
-      "name": "",
-      "country_code": "GB",
-      "latency_ms": 519,
-      "score": 95.1
-    },
-    {
-      "fingerprint": "c51315c46d99587a",
-      "host": "83.136.209.155",
+      "fingerprint": "8447a86c48764cda",
+      "host": "108.181.121.170",
       "port": 443,
-      "protocol": "vless",
+      "protocol": "ss",
       "name": "",
-      "country_code": "FR",
-      "latency_ms": 669,
-      "score": 95.0
+      "country_code": "ES",
+      "latency_ms": 716,
+      "score": 94.6
     },
     {
-      "fingerprint": "248a28c2a66ecc17",
+      "fingerprint": "71b9c7b78b864022",
       "host": "149.88.23.207",
       "port": 18000,
       "protocol": "vmess",
       "name": "",
       "country_code": "SG",
-      "latency_ms": 686,
-      "score": 94.9
+      "latency_ms": 719,
+      "score": 94.6
     },
     {
-      "fingerprint": "035a11b87072b985",
-      "host": "148.135.86.162",
-      "port": 10000,
-      "protocol": "vless",
+      "fingerprint": "fe943d53e47c1660",
+      "host": "157.254.38.210",
+      "port": 20003,
+      "protocol": "trojan",
+      "name": "",
+      "country_code": "DE",
+      "latency_ms": 877,
+      "score": 93.3
+    },
+    {
+      "fingerprint": "c20c58ff779f1bd5",
+      "host": "15.204.246.111",
+      "port": 5498,
+      "protocol": "ss",
       "name": "",
       "country_code": "US",
-      "latency_ms": 751,
-      "score": 94.3
+      "latency_ms": 919,
+      "score": 93.0
     },
     {
-      "fingerprint": "bad55278f7864fd4",
-      "host": "67.220.95.3",
-      "port": 18000,
-      "protocol": "vmess",
-      "name": "",
-      "country_code": "US",
-      "latency_ms": 829,
-      "score": 93.7
-    },
-    {
-      "fingerprint": "d7ff7b9250e6f250",
-      "host": "132.145.80.230",
-      "port": 80,
-      "protocol": "vmess",
-      "name": "",
-      "country_code": "KR",
-      "latency_ms": 829,
-      "score": 93.7
-    },
-    {
-      "fingerprint": "d244268ccfd09b2c",
-      "host": "159.89.87.21",
-      "port": 28190,
-      "protocol": "vless",
-      "name": "",
-      "country_code": "US",
-      "latency_ms": 82,
-      "score": 93.2
-    },
-    {
-      "fingerprint": "79d0a45e3cfc7aec",
-      "host": "94.198.220.229",
+      "fingerprint": "b952cb49040f8f5c",
+      "host": "163.128.98.104",
       "port": 443,
-      "protocol": "hysteria2",
+      "protocol": "vless",
       "name": "",
-      "country_code": "KZ",
-      "latency_ms": 1021,
-      "score": 90.6
+      "country_code": "SG",
+      "latency_ms": 935,
+      "score": 92.8
     },
     {
-      "fingerprint": "36a14f7ced6fa1e0",
-      "host": "94.156.250.148",
-      "port": 7001,
+      "fingerprint": "1a9b2f9fbbaa6972",
+      "host": "66.90.116.78",
+      "port": 443,
+      "protocol": "vless",
+      "name": "",
+      "country_code": "SG",
+      "latency_ms": 947,
+      "score": 92.8
+    },
+    {
+      "fingerprint": "607dd722db6ba972",
+      "host": "163.128.98.245",
+      "port": 443,
+      "protocol": "vless",
+      "name": "",
+      "country_code": "SG",
+      "latency_ms": 978,
+      "score": 92.5
+    },
+    {
+      "fingerprint": "3da45735159bb5ca",
+      "host": "8.216.8.176",
+      "port": 5555,
+      "protocol": "ss",
+      "name": "",
+      "country_code": "JP",
+      "latency_ms": 492,
+      "score": 91.6
+    },
+    {
+      "fingerprint": "9e23a41a189a6a08",
+      "host": "66.163.117.245",
+      "port": 443,
       "protocol": "ss",
       "name": "",
       "country_code": "GB",
-      "latency_ms": 1264,
-      "score": 90.2
+      "latency_ms": 359,
+      "score": 91.5
     },
     {
-      "fingerprint": "f3701d049826d051",
-      "host": "104.21.17.239",
+      "fingerprint": "8984e9861a802f2a",
+      "host": "182.255.94.9",
       "port": 443,
       "protocol": "vless",
       "name": "",
       "country_code": "US",
-      "latency_ms": 1386,
-      "score": 89.2
+      "latency_ms": 1067,
+      "score": 91.0
     },
     {
-      "fingerprint": "6e4eb77e55840b48",
-      "host": "119.236.249.180",
+      "fingerprint": "eb4ac7a8319aade5",
+      "host": "195.123.221.36",
       "port": 443,
-      "protocol": "hysteria2",
+      "protocol": "vless",
       "name": "",
-      "country_code": "HK",
-      "latency_ms": 1490,
-      "score": 82.7
+      "country_code": "NL",
+      "latency_ms": 391,
+      "score": 90.9
     },
     {
-      "fingerprint": "75982541e0bbdd4c",
-      "host": "169.197.142.22",
-      "port": 18000,
+      "fingerprint": "53fe172ce4729ada",
+      "host": "31.77.144.255",
+      "port": 8444,
+      "protocol": "vless",
+      "name": "",
+      "country_code": "SE",
+      "latency_ms": 1102,
+      "score": 90.7
+    },
+    {
+      "fingerprint": "e2b7a10ab176ec41",
+      "host": "51.79.64.198",
+      "port": 8119,
+      "protocol": "ss",
+      "name": "",
+      "country_code": "CA",
+      "latency_ms": 1229,
+      "score": 90.5
+    },
+    {
+      "fingerprint": "74ddde6f4a9e1f15",
+      "host": "47.74.0.207",
+      "port": 5555,
+      "protocol": "ss",
+      "name": "",
+      "country_code": "JP",
+      "latency_ms": 496,
+      "score": 89.9
+    },
+    {
+      "fingerprint": "247808bf92815322",
+      "host": "155.103.70.195",
+      "port": 26779,
       "protocol": "vmess",
       "name": "",
-      "country_code": "US",
-      "latency_ms": 2203,
-      "score": 82.6
+      "country_code": "TR",
+      "latency_ms": 845,
+      "score": 88.3
     },
     {
-      "fingerprint": "16167f6c3a735198",
-      "host": "150.251.113.34",
+      "fingerprint": "1b15a4453d957793",
+      "host": "8.211.131.30",
+      "port": 5555,
+      "protocol": "ss",
+      "name": "",
+      "country_code": "JP",
+      "latency_ms": 491,
+      "score": 87.6
+    },
+    {
+      "fingerprint": "aa5408a588a4a945",
+      "host": "170.168.43.28",
       "port": 443,
       "protocol": "vless",
       "name": "",
-      "country_code": "PL",
-      "latency_ms": 2408,
-      "score": 80.1
+      "country_code": "BG",
+      "latency_ms": 1277,
+      "score": 87.0
+    },
+    {
+      "fingerprint": "97a871f5290ada79",
+      "host": "8.216.10.204",
+      "port": 5555,
+      "protocol": "ss",
+      "name": "",
+      "country_code": "JP",
+      "latency_ms": 486,
+      "score": 86.8
     },
     {
       "fingerprint": "9f4c23c43ed0ae81",
@@ -1028,28 +838,18 @@
       "protocol": "vless",
       "name": "",
       "country_code": "FR",
-      "latency_ms": 2761,
-      "score": 78.1
+      "latency_ms": 2033,
+      "score": 84.0
     },
     {
-      "fingerprint": "532a31cab6a405ca",
-      "host": "51.79.85.185",
-      "port": 8118,
+      "fingerprint": "ea7fdafe0a74a163",
+      "host": "82.38.31.199",
+      "port": 8080,
       "protocol": "ss",
       "name": "",
-      "country_code": "CA",
-      "latency_ms": 2913,
-      "score": 76.9
-    },
-    {
-      "fingerprint": "c326354406b7733e",
-      "host": "140.245.113.33",
-      "port": 443,
-      "protocol": "vless",
-      "name": "",
-      "country_code": "SG",
-      "latency_ms": 991,
-      "score": 69.8
+      "country_code": "NL",
+      "latency_ms": 2244,
+      "score": 82.3
     },
     {
       "fingerprint": "5bd5b2913c1aa7c1",
@@ -1058,68 +858,58 @@
       "protocol": "ss",
       "name": "",
       "country_code": "CA",
-      "latency_ms": 1538,
-      "score": 68.5
+      "latency_ms": 114,
+      "score": 81.8
     },
     {
-      "fingerprint": "5f906441c3cc7390",
-      "host": "168.138.43.75",
-      "port": 80,
-      "protocol": "vmess",
-      "name": "",
-      "country_code": "JP",
-      "latency_ms": 2703,
-      "score": 66.3
-    },
-    {
-      "fingerprint": "baf50294b99a8fd7",
-      "host": "47.74.18.249",
+      "fingerprint": "55783d9e3d52eca3",
+      "host": "8.211.129.80",
       "port": 5555,
       "protocol": "ss",
       "name": "",
       "country_code": "JP",
-      "latency_ms": 483,
-      "score": 64.5
+      "latency_ms": 489,
+      "score": 81.8
     },
     {
-      "fingerprint": "1b73dfe197c22872",
-      "host": "8.209.236.2",
-      "port": 5555,
-      "protocol": "ss",
-      "name": "",
-      "country_code": "JP",
-      "latency_ms": 474,
-      "score": 62.7
-    },
-    {
-      "fingerprint": "a75fe25767b6bd39",
-      "host": "15.204.247.124",
-      "port": 2375,
+      "fingerprint": "13c586887cfcc0c6",
+      "host": "15.204.246.107",
+      "port": 8888,
       "protocol": "ss",
       "name": "",
       "country_code": "US",
-      "latency_ms": 4682,
-      "score": 62.6
+      "latency_ms": 2332,
+      "score": 80.8
     },
     {
-      "fingerprint": "58fb6ef2ee3bfbe4",
-      "host": "156.245.232.239",
-      "port": 35043,
-      "protocol": "vmess",
-      "name": "",
-      "country_code": "HK",
-      "latency_ms": 1115,
-      "score": 58.6
-    },
-    {
-      "fingerprint": "6d3baca9894bfdba",
-      "host": "104.21.24.238",
-      "port": 443,
+      "fingerprint": "d244268ccfd09b2c",
+      "host": "159.89.87.21",
+      "port": 28190,
       "protocol": "vless",
       "name": "",
       "country_code": "US",
-      "latency_ms": 1967,
-      "score": 58.1
+      "latency_ms": 302,
+      "score": 80.8
+    },
+    {
+      "fingerprint": "49947075e177c23c",
+      "host": "57.129.132.223",
+      "port": 80,
+      "protocol": "vmess",
+      "name": "",
+      "country_code": "GB",
+      "latency_ms": 1012,
+      "score": 76.7
+    },
+    {
+      "fingerprint": "43566cc26e0bfb9b",
+      "host": "15.204.246.132",
+      "port": 7307,
+      "protocol": "ss",
+      "name": "",
+      "country_code": "US",
+      "latency_ms": 2962,
+      "score": 76.5
     },
     {
       "fingerprint": "fe78ef8e58c4f660",
@@ -1128,18 +918,248 @@
       "protocol": "ss",
       "name": "",
       "country_code": "JP",
-      "latency_ms": 1353,
-      "score": 57.0
+      "latency_ms": 777,
+      "score": 75.6
     },
     {
-      "fingerprint": "f01af06bd2d2eaf8",
-      "host": "153.52.85.198",
+      "fingerprint": "38c326a0dac7ccf4",
+      "host": "54.64.16.147",
+      "port": 8087,
+      "protocol": "ss",
+      "name": "",
+      "country_code": "JP",
+      "latency_ms": 2922,
+      "score": 75.2
+    },
+    {
+      "fingerprint": "742197706604606f",
+      "host": "129.146.143.80",
+      "port": 48111,
+      "protocol": "vmess",
+      "name": "",
+      "country_code": "US",
+      "latency_ms": 2228,
+      "score": 74.6
+    },
+    {
+      "fingerprint": "a9dbc9d347ad5a5b",
+      "host": "5.222.1.72",
       "port": 443,
       "protocol": "vless",
       "name": "",
+      "country_code": "FI",
+      "latency_ms": 3354,
+      "score": 73.3
+    },
+    {
+      "fingerprint": "c737d69f49dc4abd",
+      "host": "38.91.107.19",
+      "port": 19999,
+      "protocol": "ss",
+      "name": "",
+      "country_code": "US",
+      "latency_ms": 3424,
+      "score": 72.7
+    },
+    {
+      "fingerprint": "b43d8b092e224864",
+      "host": "212.80.221.206",
+      "port": 3939,
+      "protocol": "vless",
+      "name": "",
+      "country_code": "IE",
+      "latency_ms": 983,
+      "score": 72.5
+    },
+    {
+      "fingerprint": "ed7bd9c876066741",
+      "host": "141.98.101.179",
+      "port": 443,
+      "protocol": "ss",
+      "name": "",
+      "country_code": "GB",
+      "latency_ms": 1608,
+      "score": 64.0
+    },
+    {
+      "fingerprint": "bad55278f7864fd4",
+      "host": "67.220.95.3",
+      "port": 18000,
+      "protocol": "vmess",
+      "name": "",
+      "country_code": "US",
+      "latency_ms": 4551,
+      "score": 63.6
+    },
+    {
+      "fingerprint": "dd958252471eb70b",
+      "host": "141.98.101.182",
+      "port": 443,
+      "protocol": "ss",
+      "name": "",
+      "country_code": "GB",
+      "latency_ms": 304,
+      "score": 62.9
+    },
+    {
+      "fingerprint": "b3835795c5d792c3",
+      "host": "142.111.17.243",
+      "port": 443,
+      "protocol": "vless",
+      "name": "",
+      "country_code": "US",
+      "latency_ms": 796,
+      "score": 62.6
+    },
+    {
+      "fingerprint": "d20a7abcd2a8868e",
+      "host": "136.176.66.193",
+      "port": 443,
+      "protocol": "ss",
+      "name": "",
+      "country_code": "DE",
+      "latency_ms": 4698,
+      "score": 62.4
+    },
+    {
+      "fingerprint": "9d26f954786df313",
+      "host": "82.38.31.186",
+      "port": 8080,
+      "protocol": "ss",
+      "name": "",
       "country_code": "NL",
-      "latency_ms": 2108,
-      "score": 51.9
+      "latency_ms": 4760,
+      "score": 61.9
+    },
+    {
+      "fingerprint": "baf50294b99a8fd7",
+      "host": "47.74.18.249",
+      "port": 5555,
+      "protocol": "ss",
+      "name": "",
+      "country_code": "JP",
+      "latency_ms": 499,
+      "score": 58.1
+    },
+    {
+      "fingerprint": "3640c259142b5ad8",
+      "host": "168.138.205.100",
+      "port": 53758,
+      "protocol": "ss",
+      "name": "",
+      "country_code": "JP",
+      "latency_ms": 913,
+      "score": 56.8
+    },
+    {
+      "fingerprint": "d37e7776c556ba5a",
+      "host": "202.61.246.28",
+      "port": 443,
+      "protocol": "vless",
+      "name": "",
+      "country_code": "DE",
+      "latency_ms": 1126,
+      "score": 53.3
+    },
+    {
+      "fingerprint": "33af49a3c9b7ade8",
+      "host": "186.244.245.117",
+      "port": 443,
+      "protocol": "vless",
+      "name": "",
+      "country_code": "US",
+      "latency_ms": 1551,
+      "score": 51.7
+    },
+    {
+      "fingerprint": "724785c50e5d47eb",
+      "host": "15.204.247.206",
+      "port": 4444,
+      "protocol": "ss",
+      "name": "",
+      "country_code": "US",
+      "latency_ms": 4252,
+      "score": 50.5
+    },
+    {
+      "fingerprint": "c96294eb5b918359",
+      "host": "8.216.18.167",
+      "port": 5555,
+      "protocol": "ss",
+      "name": "",
+      "country_code": "JP",
+      "latency_ms": 1589,
+      "score": 50.1
+    },
+    {
+      "fingerprint": "059a94d33fb1752d",
+      "host": "47.91.2.13",
+      "port": 5555,
+      "protocol": "ss",
+      "name": "",
+      "country_code": "JP",
+      "latency_ms": 909,
+      "score": 47.6
+    },
+    {
+      "fingerprint": "75b78eddcd6fe27b",
+      "host": "8.216.9.15",
+      "port": 5555,
+      "protocol": "ss",
+      "name": "",
+      "country_code": "JP",
+      "latency_ms": 1126,
+      "score": 46.6
+    },
+    {
+      "fingerprint": "d6aded825c15028b",
+      "host": "8.216.15.55",
+      "port": 5555,
+      "protocol": "ss",
+      "name": "",
+      "country_code": "JP",
+      "latency_ms": 1712,
+      "score": 45.9
+    },
+    {
+      "fingerprint": "8aad92ec353bbd54",
+      "host": "38.207.178.28",
+      "port": 20086,
+      "protocol": "vless",
+      "name": "",
+      "country_code": "HK",
+      "latency_ms": 2473,
+      "score": 45.6
+    },
+    {
+      "fingerprint": "95b6bbf635900c03",
+      "host": "8.216.4.158",
+      "port": 5555,
+      "protocol": "ss",
+      "name": "",
+      "country_code": "JP",
+      "latency_ms": 2171,
+      "score": 40.6
+    },
+    {
+      "fingerprint": "e38d2744dd16ef80",
+      "host": "156.245.232.239",
+      "port": 35043,
+      "protocol": "vmess",
+      "name": "",
+      "country_code": "HK",
+      "latency_ms": 3767,
+      "score": 32.1
+    },
+    {
+      "fingerprint": "559eed1ef9864bb7",
+      "host": "47.74.49.154",
+      "port": 5555,
+      "protocol": "ss",
+      "name": "",
+      "country_code": "JP",
+      "latency_ms": 3894,
+      "score": 21.8
     }
   ]
 }
